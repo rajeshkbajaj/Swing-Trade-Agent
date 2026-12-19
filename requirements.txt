@@ -1,0 +1,29 @@
+pandas>=2.0
+numpy>=1.24
+yfinance>=0.2.40
+# Technical indicators are implemented locally in indicators.py.
+# Avoid pandas-ta here because recent builds depend on numba versions that
+# reject Python 3.14 during installation.
+requests>=2.31
+python-dotenv>=1.0
+rich>=13.7
+openai>=1.40
+streamlit>=1.36
+greenlet>=3.0
+playwright>=1.40
+# Used by moneycontrol_client to defeat headless-detection on MC's Akamai edge.
+playwright-stealth>=1.0
+scikit-learn>=1.4
+joblib>=1.3
+# Used by results_calendar (Screener.in scrape via pandas.read_html).
+lxml>=5.0
+beautifulsoup4>=4.12
+# Third HTML parser -- pandas.read_html falls through lxml -> bs4 -> html5lib.
+html5lib>=1.1
+# Optional: lightgbm (faster + native gradient boosting).
+# The meta-labeler uses it if present, else falls back to sklearn's
+# HistGradientBoostingClassifier.
+# lightgbm>=4.0
+
+# Used by telegram_calls.py to read the Telegram group.
+telethon>=1.36

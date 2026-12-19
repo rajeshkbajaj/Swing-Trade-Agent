@@ -1,0 +1,51 @@
+# Python
+.venv/
+venv/
+ENV/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+.pytest_cache/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Environment
+.env
+.env.local
+*.session
+*.session-journal
+
+# Data & Cache
+output/
+.cache/
+*.log
+*.err.log
+*.out.log
+*.pickle
+*.pkl
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+research/
+user_settings.json
+predictions_log.py
+scan_picks_log.py
+tg.session
+app_GOLD_backup.pyc
+streamlit_8501.err.log
+streamlit_8501.out.log
+streamlit_8502.err.log
+streamlit_8502.out.log
